@@ -9,7 +9,8 @@ export const desktopTarget = process.platform === "darwin" ? (process.arch === "
 
 export default {
   app: {
-    name: "toonflow",
+    name: "my-ai-drama",
+    // 标识符保持与原项目一致，避免更新器/配置目录失效；如需彻底独立需同步改更新器中的硬编码。
     identifier: "local.toonflow.desktop",
     version: process.env.appVersion ?? "2.0.0",
     urlSchemes: ["toonflow"],
